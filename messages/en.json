@@ -1,0 +1,6 @@
+{
+  "Home": {
+    "title": "Welcome to App Template",
+    "description": "A clean Next.js template with TypeScript, Redux Toolkit, RTK Query, and i18n support."
+  }
+}
